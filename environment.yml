@@ -1,0 +1,11 @@
+name: chemevorag-phase1
+channels:
+  - defaults
+dependencies:
+  - python=3.10
+  - pydantic
+  - pyyaml
+  - pytest
+  - pip
+  - pip:
+      - neo4j

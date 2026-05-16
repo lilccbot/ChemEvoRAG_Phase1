@@ -1,0 +1,194 @@
+[
+  {
+    "molecule_card_id": "pubchem_7582",
+    "doc_id": "pubchem_seed",
+    "local_ids": [
+      "CID:7582",
+      "DCHA",
+      "di(cyclohexyl)amine"
+    ],
+    "names": [
+      "dicyclohexylamine",
+      "N-cyclohexylcyclohexanamine"
+    ],
+    "raw_smiles": "C1CCC(CC1)NC2CCCCC2",
+    "canonical_smiles": "C1CCC(CC1)NC2CCCCC2",
+    "inchi_key": "XBPCUCUWBYBCDP-UHFFFAOYSA-N",
+    "iupac_name": "N-cyclohexylcyclohexanamine",
+    "aliases": [
+      "DCHA",
+      "di(cyclohexyl)amine",
+      "dicyclohexylamine",
+      "N-cyclohexylcyclohexanamine"
+    ],
+    "source_mentions": [],
+    "source_images": [],
+    "linked_elementkg_id": "pubchem:7582",
+    "confidence": 1.0,
+    "normalization_status": "success",
+    "raw_payload": {
+      "source": "PubChem PUG REST",
+      "query_name": "dicyclohexylamine",
+      "properties": {
+        "CID": 7582,
+        "MolecularFormula": "C12H23N",
+        "MolecularWeight": "181.32",
+        "SMILES": "C1CCC(CC1)NC2CCCCC2",
+        "ConnectivitySMILES": "C1CCC(CC1)NC2CCCCC2",
+        "InChIKey": "XBPCUCUWBYBCDP-UHFFFAOYSA-N",
+        "IUPACName": "N-cyclohexylcyclohexanamine"
+      }
+    },
+    "errors": []
+  },
+  {
+    "molecule_card_id": "pubchem_702",
+    "doc_id": "pubchem_seed",
+    "local_ids": [
+      "CID:702",
+      "EtOH"
+    ],
+    "names": [
+      "ethanol"
+    ],
+    "raw_smiles": "CCO",
+    "canonical_smiles": "CCO",
+    "inchi_key": "LFQSCWFLJHTTHZ-UHFFFAOYSA-N",
+    "iupac_name": "ethanol",
+    "aliases": [
+      "EtOH",
+      "ethanol"
+    ],
+    "source_mentions": [],
+    "source_images": [],
+    "linked_elementkg_id": "pubchem:702",
+    "confidence": 1.0,
+    "normalization_status": "success",
+    "raw_payload": {
+      "source": "PubChem PUG REST",
+      "query_name": "ethanol",
+      "properties": {
+        "CID": 702,
+        "MolecularFormula": "C2H6O",
+        "MolecularWeight": "46.07",
+        "SMILES": "CCO",
+        "ConnectivitySMILES": "CCO",
+        "InChIKey": "LFQSCWFLJHTTHZ-UHFFFAOYSA-N",
+        "IUPACName": "ethanol"
+      }
+    },
+    "errors": []
+  },
+  {
+    "molecule_card_id": "pubchem_240",
+    "doc_id": "pubchem_seed",
+    "local_ids": [
+      "CID:240"
+    ],
+    "names": [
+      "benzaldehyde"
+    ],
+    "raw_smiles": "C1=CC=C(C=C1)C=O",
+    "canonical_smiles": "C1=CC=C(C=C1)C=O",
+    "inchi_key": "HUMNYLRZRPPJDN-UHFFFAOYSA-N",
+    "iupac_name": "benzaldehyde",
+    "aliases": [
+      "benzaldehyde"
+    ],
+    "source_mentions": [],
+    "source_images": [],
+    "linked_elementkg_id": "pubchem:240",
+    "confidence": 1.0,
+    "normalization_status": "success",
+    "raw_payload": {
+      "source": "PubChem PUG REST",
+      "query_name": "benzaldehyde",
+      "properties": {
+        "CID": 240,
+        "MolecularFormula": "C7H6O",
+        "MolecularWeight": "106.12",
+        "SMILES": "C1=CC=C(C=C1)C=O",
+        "ConnectivitySMILES": "C1=CC=C(C=C1)C=O",
+        "InChIKey": "HUMNYLRZRPPJDN-UHFFFAOYSA-N",
+        "IUPACName": "benzaldehyde"
+      }
+    },
+    "errors": []
+  },
+  {
+    "molecule_card_id": "pubchem_6115",
+    "doc_id": "pubchem_seed",
+    "local_ids": [
+      "CID:6115"
+    ],
+    "names": [
+      "aniline"
+    ],
+    "raw_smiles": "C1=CC=C(C=C1)N",
+    "canonical_smiles": "C1=CC=C(C=C1)N",
+    "inchi_key": "PAYRUJLWNCNPSJ-UHFFFAOYSA-N",
+    "iupac_name": "aniline",
+    "aliases": [
+      "aniline"
+    ],
+    "source_mentions": [],
+    "source_images": [],
+    "linked_elementkg_id": "pubchem:6115",
+    "confidence": 1.0,
+    "normalization_status": "success",
+    "raw_payload": {
+      "source": "PubChem PUG REST",
+      "query_name": "aniline",
+      "properties": {
+        "CID": 6115,
+        "MolecularFormula": "C6H7N",
+        "MolecularWeight": "93.13",
+        "SMILES": "C1=CC=C(C=C1)N",
+        "ConnectivitySMILES": "C1=CC=C(C=C1)N",
+        "InChIKey": "PAYRUJLWNCNPSJ-UHFFFAOYSA-N",
+        "IUPACName": "aniline"
+      }
+    },
+    "errors": []
+  },
+  {
+    "molecule_card_id": "pubchem_2244",
+    "doc_id": "pubchem_seed",
+    "local_ids": [
+      "CID:2244",
+      "acetylsalicylic acid"
+    ],
+    "names": [
+      "aspirin",
+      "2-acetyloxybenzoic acid"
+    ],
+    "raw_smiles": "CC(=O)OC1=CC=CC=C1C(=O)O",
+    "canonical_smiles": "CC(=O)OC1=CC=CC=C1C(=O)O",
+    "inchi_key": "BSYNRYMUTXBXSQ-UHFFFAOYSA-N",
+    "iupac_name": "2-acetyloxybenzoic acid",
+    "aliases": [
+      "acetylsalicylic acid",
+      "aspirin",
+      "2-acetyloxybenzoic acid"
+    ],
+    "source_mentions": [],
+    "source_images": [],
+    "linked_elementkg_id": "pubchem:2244",
+    "confidence": 1.0,
+    "normalization_status": "success",
+    "raw_payload": {
+      "source": "PubChem PUG REST",
+      "query_name": "aspirin",
+      "properties": {
+        "CID": 2244,
+        "MolecularFormula": "C9H8O4",
+        "MolecularWeight": "180.16",
+        "SMILES": "CC(=O)OC1=CC=CC=C1C(=O)O",
+        "ConnectivitySMILES": "CC(=O)OC1=CC=CC=C1C(=O)O",
+        "InChIKey": "BSYNRYMUTXBXSQ-UHFFFAOYSA-N",
+        "IUPACName": "2-acetyloxybenzoic acid"
+      }
+    },
+    "errors": []
+  }
+]

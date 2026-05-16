@@ -1,0 +1,103 @@
+[
+  {
+    "fact_card_id": "fact_identity_pubchem_7582",
+    "doc_id": "pubchem_seed",
+    "fact_type": "identity",
+    "claim": "dicyclohexylamine has PubChem id pubchem:7582. Known aliases include DCHA, di(cyclohexyl)amine, dicyclohexylamine, N-cyclohexylcyclohexanamine.",
+    "entities": [
+      "pubchem_7582",
+      "pubchem:7582",
+      "dicyclohexylamine",
+      "N-cyclohexylcyclohexanamine",
+      "DCHA",
+      "di(cyclohexyl)amine"
+    ],
+    "supporting_blocks": [],
+    "supporting_figures": [],
+    "source": null,
+    "confidence": 1.0,
+    "raw_payload": {
+      "source": "PubChem seed bootstrap"
+    },
+    "errors": []
+  },
+  {
+    "fact_card_id": "fact_identity_pubchem_702",
+    "doc_id": "pubchem_seed",
+    "fact_type": "identity",
+    "claim": "ethanol has PubChem id pubchem:702. Known aliases include EtOH, ethanol.",
+    "entities": [
+      "pubchem_702",
+      "pubchem:702",
+      "ethanol",
+      "EtOH"
+    ],
+    "supporting_blocks": [],
+    "supporting_figures": [],
+    "source": null,
+    "confidence": 1.0,
+    "raw_payload": {
+      "source": "PubChem seed bootstrap"
+    },
+    "errors": []
+  },
+  {
+    "fact_card_id": "fact_identity_pubchem_240",
+    "doc_id": "pubchem_seed",
+    "fact_type": "identity",
+    "claim": "benzaldehyde has PubChem id pubchem:240. Known aliases include benzaldehyde.",
+    "entities": [
+      "pubchem_240",
+      "pubchem:240",
+      "benzaldehyde"
+    ],
+    "supporting_blocks": [],
+    "supporting_figures": [],
+    "source": null,
+    "confidence": 1.0,
+    "raw_payload": {
+      "source": "PubChem seed bootstrap"
+    },
+    "errors": []
+  },
+  {
+    "fact_card_id": "fact_identity_pubchem_6115",
+    "doc_id": "pubchem_seed",
+    "fact_type": "identity",
+    "claim": "aniline has PubChem id pubchem:6115. Known aliases include aniline.",
+    "entities": [
+      "pubchem_6115",
+      "pubchem:6115",
+      "aniline"
+    ],
+    "supporting_blocks": [],
+    "supporting_figures": [],
+    "source": null,
+    "confidence": 1.0,
+    "raw_payload": {
+      "source": "PubChem seed bootstrap"
+    },
+    "errors": []
+  },
+  {
+    "fact_card_id": "fact_identity_pubchem_2244",
+    "doc_id": "pubchem_seed",
+    "fact_type": "identity",
+    "claim": "aspirin has PubChem id pubchem:2244. Known aliases include acetylsalicylic acid, aspirin, 2-acetyloxybenzoic acid.",
+    "entities": [
+      "pubchem_2244",
+      "pubchem:2244",
+      "aspirin",
+      "2-acetyloxybenzoic acid",
+      "acetylsalicylic acid"
+    ],
+    "supporting_blocks": [],
+    "supporting_figures": [],
+    "source": null,
+    "confidence": 1.0,
+    "raw_payload": {
+      "source": "PubChem seed bootstrap"
+    },
+    "errors": []
+  }
+]
